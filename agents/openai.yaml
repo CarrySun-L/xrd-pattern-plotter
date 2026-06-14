@@ -1,0 +1,9 @@
+interface:
+  display_name: "XRD Pattern Plotter"
+  short_description: "Batch plot publication-ready XRD patterns from txt/csv data."
+  brand_color: "#4C78A8"
+  default_prompt: "Use $xrd-pattern-plotter to read raw XRD txt/csv files, normalize intensities, draw stacked journal-style XRD patterns, and generate processed data plus a report."
+
+policy:
+  allow_implicit_invocation: true
+

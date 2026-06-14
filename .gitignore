@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
+__pycache__/
+.pytest_cache/
+processed_data/
+output/
+report/
+raw_data/
+
